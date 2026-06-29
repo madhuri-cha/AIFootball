@@ -1,127 +1,274 @@
-# AIFootball
-<div align="center">
+# ⚽ AI Football Match Explainer
+### Explain the Moments. Build Trust. Understand the Game.
 
-# ⚽ AI Football Match Explainer 🤖
+## 📌 Problem Statement
 
-### Explain the Moments • Understand the Game • Build Trust with AI
+Football is the world's most popular sport, yet millions of fans struggle to understand the tactical decisions, momentum shifts, referee rulings (VAR), and key events that determine the outcome of a match. Existing platforms mainly provide scores, statistics, and highlights but fail to explain *why* these moments happened.
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&pause=1000&color=00C853&center=true&vCenter=true&width=650&lines=AI+Powered+Football+Analysis;Explain+Every+Match+Moment;IBM+Granite+%7C+LangChain+%7C+React;World+Cup+Innovation+Challenge+2026" />
-
----
-
-<img src="https://img.shields.io/badge/IBM-Granite-blue?style=for-the-badge&logo=ibm">
-<img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react">
-<img src="https://img.shields.io/badge/Node.js-Express-green?style=for-the-badge&logo=node.js">
-<img src="https://img.shields.io/badge/MongoDB-Database-darkgreen?style=for-the-badge&logo=mongodb">
-<img src="https://img.shields.io/badge/LangChain-AI-orange?style=for-the-badge">
-
-</div>
-
-<p align="center">
-
-<img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="700">
-
-</p>
-## 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,python,git,github,vscode"/>
-
-</p>
-```text
-                 ⚽ Match Data
-                       │
-                       ▼
-          📊 Data Processing Layer
-                       │
-                       ▼
-          🤖 IBM Granite AI Analysis
-         ┌──────────┼──────────┐
-         ▼          ▼          ▼
-  📈 Momentum   🎯 Tactical   🟥 VAR
-   Analysis      Insights    Explanation
-         └──────────┼──────────┘
-                    ▼
-          💬 AI Match Summary
-                    ▼
-          🌍 React Web Dashboard
+This project aims to bridge that gap by using Artificial Intelligence to provide human-friendly explanations of match events, tactical changes, player performances, and referee decisions, making football easier to understand for both new and experienced fans.
 
 ---
 
-# ✨ Feature Cards
+# 🎯 Objective
 
-```markdown
-## ✨ Features
+Develop an AI-powered football analysis platform that helps users understand soccer before, during, and after a match through explainable AI.
 
-✅ AI Match Explainer
+Instead of simply showing statistics, the platform answers questions such as:
 
-⚽ Tactical Analysis
-
-📊 Momentum Visualization
-
-🟥 VAR Explanation
-
-💬 AI Chatbot
-
-🌍 Multilingual Support
-
-📈 Match Insights
-
-🤖 IBM Granite AI          
-
-```mermaid
-flowchart TD
-
-A[Football Match Data] --> B[Backend API]
-
-B --> C[IBM Granite AI]
-
-C --> D[Match Summary]
-
-C --> E[Tactical Analysis]
-
-C --> F[VAR Explanation]
-
-C --> G[Momentum Detection]
-
-D --> H[React Dashboard]
-
-E --> H
-
-F --> H
-
-G --> H
-
-H --> I[Football Fans]
-
-          
-GitHub supports **Mermaid diagrams**, which render as interactive diagrams.
+- Why did Team A dominate the second half?
+- Why was the goal disallowed?
+- What tactical change shifted momentum?
+- Which player had the biggest impact?
+- What does the match data actually mean?
 
 ---
 
-# 📈 Project Progress
+# 🚀 Features
 
-```markdown
-## 🚧 Development Progress
+### 🤖 AI Match Explainer
+- AI-generated match summaries
+- Tactical analysis
+- Player performance insights
+- Match momentum explanation
 
-- 🟢 Planning ██████████ 100%
+### 📊 Match Statistics Dashboard
+- Possession
+- Shots on Target
+- Pass Accuracy
+- Expected Goals (xG)
+- Fouls
+- Cards
+- Corners
 
-- 🟢 UI Design ████████░░ 80%
+### ⚡ Momentum Analysis
+Visual representation of momentum shifts during the match with AI-generated explanations.
 
-- 🟢 Backend ███████░░░ 70%
+### 🟥 AI VAR Explainer
+Explains referee decisions such as:
+- Offside
+- Handball
+- Penalties
+- Red Cards
 
-- 🟢 IBM Granite Integration ██████░░░░ 60%
+### 🌍 Multilingual Support
+Explain football concepts in multiple languages to make the sport more accessible worldwide.
 
-- 🟢 AI Testing ████░░░░░░ 40%
+### 💬 AI Chat Assistant
+Users can ask:
 
-![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue&style=for-the-badge)
-<div align="center">
+> Why did Argentina win?
 
-## ⭐ If you like this project, don't forget to Star the Repository ⭐
+> Explain this formation.
 
-Made with ❤️ using IBM Granite, React, Node.js & AI
+> Why was the penalty awarded?
 
-⚽ Explain Every Goal. Every Decision. Every Moment.
+The AI responds with simple, understandable explanations.
 
-</div>
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+
+## Backend
+- Node.js
+- Express.js
+
+## Database
+- MongoDB
+
+## AI Technologies
+- IBM Granite LLM
+- LangChain
+- IBM Bob
+- Docling (Optional)
+
+---
+
+# 🏗 System Architecture
+
+```
+                Football Match Data
+                         │
+                         ▼
+                 Data Processing Layer
+                         │
+                         ▼
+               AI Analysis (IBM Granite)
+                         │
+        ┌────────────────┼─────────────────┐
+        ▼                ▼                 ▼
+  Match Summary     Tactical Analysis    VAR Explanation
+        │                │                 │
+        └────────────────┼─────────────────┘
+                         ▼
+                 React Web Application
+                         │
+                         ▼
+                       End User
+```
+
+---
+
+# 📂 Project Structure
+
+```
+AI-Football-Match-Explainer/
+
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   ├── services/
+│   ├── server.js
+│   └── package.json
+│
+├── data/
+│   └── sample_match_data.json
+│
+├── screenshots/
+│
+├── README.md
+│
+└── LICENSE
+```
+
+---
+
+# ⚙ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/AI-Football-Match-Explainer.git
+```
+
+Move into the project directory
+
+```bash
+cd AI-Football-Match-Explainer
+```
+
+---
+
+## Install Backend
+
+```bash
+cd backend
+npm install
+```
+
+Start backend
+
+```bash
+npm start
+```
+
+---
+
+## Install Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+# 💡 How It Works
+
+1. User uploads match statistics or selects a completed match.
+2. Backend processes the data.
+3. IBM Granite analyzes:
+   - Match events
+   - Player statistics
+   - Tactical changes
+   - Momentum shifts
+4. AI generates easy-to-understand explanations.
+5. Results are displayed in an interactive dashboard.
+
+---
+
+# 📷 Screenshots
+
+Add screenshots of:
+
+- Home Page
+- Dashboard
+- Match Analysis
+- AI Chat
+- Momentum Graph
+
+---
+
+# 🎥 Demo Video
+
+Project Demo:
+
+```
+https://your-demo-video-link.com
+```
+
+---
+
+# 🌟 Future Enhancements
+
+- Live Match Analysis
+- Voice Assistant
+- AI Commentary
+- Player Comparison
+- Team Strategy Simulation
+- Mobile Application
+- Fantasy Football Insights
+
+---
+
+# 📈 Expected Impact
+
+This project improves football accessibility by:
+
+- Helping beginners understand the game.
+- Increasing trust through explainable AI.
+- Making tactical analysis easier.
+- Supporting multilingual audiences.
+- Enhancing fan engagement during global tournaments like the FIFA World Cup.
+
+---
+
+# 👥 Team Members
+
+| Name | Role |
+|------|------|
+| Your Name | Full Stack Developer |
+| Member 2 | AI Engineer |
+| Member 3 | UI/UX Designer |
+
+---
+
+# 📜 License
+
+This project is developed for the **IBM June Innovation Challenge**.
+
+Licensed under the MIT License.
+
+---
+
+# 🙏 Acknowledgements
+
+- IBM Granite
+- IBM Bob
+- LangChain
+- Docling
+- FIFA Match Data
+- Open Source Community
