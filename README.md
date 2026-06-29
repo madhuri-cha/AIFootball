@@ -150,7 +150,7 @@ AI-Football-Match-Explainer/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Football-Match-Explainer.git
+git clone https://github.com/madhuri-cha/AIFootball.git
 ```
 
 Move into the project directory
